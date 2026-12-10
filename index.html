@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StreamBase | Movie Discovery</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"></head>
+
+<body>
+<!-- NAVBAR -->
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <span>STREAM</span>BASE
+    </a>
+
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="pages/discover.html">Discover</a>
+        <a href="pages/tvshows.html">TV Shows</a>
+        <a href="pages/watchlist.html">My Watchlist</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <div class="nav-right">
+        <button class="search-btn" aria-label="Search">⌕</button>
+        <button class="profile-btn" aria-label="Profile">P</button>
+    </div>
+
+</header>
+
+    </header>
+
+
+    <!-- HERO BANNER -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="featured-label">WELCOME TO STREAMBASE</span>
+
+            <h1>Discover<br>New Worlds.</h1>
+
+            <p>
+                Your destination for movies from every corner
+                of the world. Explore Tamil, English, Hindi,
+                Korean and more.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button class="explore-btn"
+                    onclick="document.getElementById('trendingSection').scrollIntoView({behavior:'smooth'})">
+                    Explore Movies
+                </button>
+
+                <button class="info-btn"
+                    onclick="document.getElementById('languageSection').scrollIntoView({behavior:'smooth'})">
+                    Explore Languages
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LANGUAGE FILTER -->
+    <section class="language-section" id="languageSection">
+
+        <h2>Explore By Language</h2>
+
+        <div class="language-list">
+
+            <button class="active" data-language="all">All</button>
+            <button data-language="ta">Tamil</button>
+            <button data-language="en">English</button>
+            <button data-language="hi">Hindi</button>
+            <button data-language="te">Telugu</button>
+            <button data-language="ml">Malayalam</button>
+            <button data-language="kn">Kannada</button>
+            <button data-language="ko">Korean</button>
+            <button data-language="ja">Japanese</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRENDING MOVIES -->
+    <section class="movie-section" id="trendingSection">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-label">POPULAR RIGHT NOW</span>
+                <h2>Trending Movies</h2>
+            </div>
+        </div>
+
+        <div class="movie-row" id="trendingMovies">
+            <p class="loading">Loading trending movies...</p>
+        </div>
+
+    </section>
+
+
+    <!-- TOP RATED MOVIES -->
+    <section class="movie-section">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-label">BEST OF THE BEST</span>
+                <h2>Top Rated Movies</h2>
+            </div>
+        </div>
+
+        <div class="movie-row" id="topRatedMovies">
+            <p class="loading">Loading top-rated movies...</p>
+        </div>
+
+    </section>
+
+
+    <!-- TAMIL MOVIES -->
+    <section class="movie-section language-movie-section" id="tamilSection">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">KOLLYWOOD</span>
+                <h2>Tamil Movies</h2>
+            </div>
+        </div>
+        <div class="movie-row" id="tamilMovies">
+            <p class="loading">Loading Tamil movies...</p>
+        </div>
+    </section>
+
+
+    <!-- ENGLISH MOVIES -->
+    <section class="movie-section language-movie-section" id="englishSection">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">HOLLYWOOD</span>
+                <h2>English Movies</h2>
+            </div>
+        </div>
+        <div class="movie-row" id="englishMovies">
+            <p class="loading">Loading English movies...</p>
+        </div>
+    </section>
+
+
+    <!-- HINDI MOVIES -->
+    <section class="movie-section language-movie-section" id="hindiSection">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">BOLLYWOOD</span>
+                <h2>Hindi Movies</h2>
+            </div>
+        </div>
+        <div class="movie-row" id="hindiMovies">
+            <p class="loading">Loading Hindi movies...</p>
+        </div>
+    </section>
+
+
+    <!-- TELUGU MOVIES -->
+    <section class="movie-section language-movie-section" id="teluguSection">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">TOLLYWOOD</span>
+                <h2>Telugu Movies</h2>
+            </div>
+        </div>
+        <div class="movie-row" id="teluguMovies">
+            <p class="loading">Loading Telugu movies...</p>
+        </div>
+    </section>
+
+
+    <!-- MALAYALAM MOVIES -->
+    <section class="movie-section language-movie-section" id="malayalamSection">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">MOLLYWOOD</span>
+                <h2>Malayalam Movies</h2>
+            </div>
+        </div>
+        <div class="movie-row" id="malayalamMovies">
+            <p class="loading">Loading Malayalam movies...</p>
+        </div>
+    </section>
+
+
+    <!-- KANNADA MOVIES -->
+    <section class="movie-section language-movie-section" id="kannadaSection">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">SANDALWOOD</span>
+                <h2>Kannada Movies</h2>
+            </div>
+        </div>
+        <div class="movie-row" id="kannadaMovies">
+            <p class="loading">Loading Kannada movies...</p>
+        </div>
+    </section>
+
+
+    <!-- KOREAN MOVIES -->
+    <section class="movie-section language-movie-section" id="koreanSection">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">KOREAN CINEMA</span>
+                <h2>Korean Movies</h2>
+            </div>
+        </div>
+        <div class="movie-row" id="koreanMovies">
+            <p class="loading">Loading Korean movies...</p>
+        </div>
+    </section>
+
+
+    <!-- JAPANESE MOVIES -->
+    <section class="movie-section language-movie-section" id="japaneseSection">
+        <div class="section-heading">
+            <div>
+                <span class="section-label">JAPANESE CINEMA</span>
+                <h2>Japanese Movies</h2>
+            </div>
+        </div>
+        <div class="movie-row" id="japaneseMovies">
+            <p class="loading">Loading Japanese movies...</p>
+        </div>
+    </section>
+
+
+    <!-- MOVIE DETAILS POPUP -->
+    <div class="movie-modal" id="movieModal">
+
+        <div class="modal-content">
+
+            <button class="close-modal" id="closeModal"
+                aria-label="Close movie details">
+                &times;
+            </button>
+
+            <div class="modal-body">
+
+                <img id="modalPoster" src="" alt="Movie Poster">
+
+                <div class="modal-info">
+
+                    <h2 id="modalTitle">Movie Title</h2>
+
+                    <p id="modalDate"></p>
+
+                    <p id="modalRating"></p>
+
+                    <p id="modalOverview">
+                        Movie description will appear here.
+                    </p>
+
+                    <a id="trailerButton" href="#" target="_blank"
+                        rel="noopener noreferrer">
+                        ▶ Watch Trailer
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+<!-- ABOUT SECTION -->
+<section class="about-section" id="about">
+
+    <div class="about-content">
+
+        <span class="about-label">ABOUT STREAMBASE</span>
+
+        <h2>Your World of Movies & TV Shows</h2>
+
+        <p>
+            StreamBase is a movie and TV show discovery platform
+            where you can explore movies and shows from different
+            languages, including Tamil, English, Hindi, Korean
+            and many more.
+        </p>
+
+        <p>
+            Discover trending movies, explore top-rated shows,
+            watch trailers and save your favourite titles
+            to your personal watchlist.
+        </p>
+
+    </div>
+
+</section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-logo">
+            <span>STREAM</span>BASE
+        </div>
+
+        <p>
+            Discover Movies. Explore Stories. Enjoy Entertainment.
+        </p>
+
+        <p>© 2026 StreamBase. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="./js/app.js"></script>
+
+</body>
+</html>

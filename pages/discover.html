@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StreamBase | Discover Movies</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="../index.html" class="logo">
+            <span>STREAM</span>BASE
+        </a>
+
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="discover.html" class="active">Discover</a>
+            <a href="tvshows.html">TV Shows</a>
+            <a href="watchlist.html">My Watchlist</a>
+        </nav>
+
+    </header>
+
+
+    <!-- DISCOVER HEADER -->
+    <section class="discover-header">
+
+        <span class="section-label">EXPLORE STREAMBASE</span>
+
+        <h1>Discover Movies</h1>
+
+        <p>Find your favourite movies from different languages and genres.</p>
+
+    </section>
+
+
+    <!-- SEARCH AND FILTERS -->
+    <section class="discover-container">
+
+        <div class="search-box">
+
+            <input type="text" id="searchInput" placeholder="Search movies...">
+
+            <button id="searchButton">Search</button>
+
+        </div>
+
+
+        <!-- FILTERS -->
+        <div class="filter-container">
+
+            <select id="genreFilter">
+                <option value="">All Genres</option>
+            </select>
+
+            <select id="yearFilter">
+                <option value="">All Years</option>
+            </select>
+
+            <select id="ratingFilter">
+                <option value="">All Ratings</option>
+                <option value="7">7+ Rating</option>
+                <option value="8">8+ Rating</option>
+                <option value="9">9+ Rating</option>
+            </select>
+
+            <select id="languageFilter">
+                <option value="">All Languages</option>
+                <option value="ta">Tamil</option>
+                <option value="en">English</option>
+                <option value="hi">Hindi</option>
+                <option value="te">Telugu</option>
+                <option value="ml">Malayalam</option>
+                <option value="kn">Kannada</option>
+                <option value="ko">Korean</option>
+                <option value="ja">Japanese</option>
+            </select>
+
+            <button id="resetButton">Reset Filters</button>
+
+        </div>
+
+
+        <!-- MOVIE RESULTS -->
+        <div class="discover-heading">
+            <h2>Explore Movies</h2>
+        </div>
+
+        <div class="discover-grid movie-row" id="discoverMovies">
+
+            <p class="loading">Loading movies...</p>
+
+        </div>
+
+
+        <!-- PAGINATION -->
+        <div class="pagination">
+
+            <button id="previousButton">Previous</button>
+
+            <span id="pageNumber">Page 1</span>
+
+            <button id="nextButton">Next</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- MOVIE DETAILS POPUP -->
+    <div class="movie-modal" id="movieModal">
+
+        <div class="modal-content">
+
+            <button class="close-modal" id="closeModal">&times;</button>
+
+            <div class="modal-body">
+
+                <img id="modalPoster" src="" alt="Movie Poster">
+
+                <div class="modal-info">
+
+                    <h2 id="modalTitle"></h2>
+
+                    <p id="modalDate"></p>
+
+                    <p id="modalRating"></p>
+
+                    <p id="modalOverview"></p>
+
+                    <!-- TRAILER BUTTON -->
+                    <a id="trailerButton" href="#" target="_blank">
+                        Watch Trailer
+                    </a>
+
+                    <!-- WATCHLIST BUTTON -->
+                    <button id="addToWatchlistButton">
+                        + Add to Watchlist
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-logo">
+            STREAM<span>BASE</span>
+        </div>
+
+        <p>Discover. Explore. Enjoy Movies.</p>
+
+        <p>© 2026 StreamBase. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="../js/discover.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamBase | TV Shows</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="../index.html" class="logo">
+            <span>STREAM</span>BASE
+        </a>
+
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="discover.html">Discover</a>
+            <a href="tvshows.html" class="active">TV Shows</a>
+            <a href="watchlist.html">My Watchlist</a>
+        </nav>
+    </header>
+
+    <section class="discover-header">
+        <h1>Explore TV Shows 📺</h1>
+        <p>Discover TV shows from different languages around the world.</p>
+    </section>
+
+    <section class="discover-container">
+
+        <div class="search-box">
+            <input type="text" id="tvSearchInput"
+                placeholder="Search TV shows...">
+            <button id="tvSearchButton">Search</button>
+        </div>
+
+        <div class="filter-container">
+            <select id="tvLanguageFilter">
+                <option value="">All Languages</option>
+                <option value="ta">Tamil</option>
+                <option value="en">English</option>
+                <option value="hi">Hindi</option>
+                <option value="te">Telugu</option>
+                <option value="ml">Malayalam</option>
+                <option value="kn">Kannada</option>
+                <option value="ko">Korean</option>
+                <option value="ja">Japanese</option>
+                <option value="es">Spanish</option>
+            </select>
+        </div>
+
+        <div class="movie-grid" id="tvGrid"></div>
+
+        <div class="pagination">
+            <button id="tvPreviousButton">Previous</button>
+            <span id="tvPageNumber">Page 1</span>
+            <button id="tvNextButton">Next</button>
+        </div>
+
+    </section>
+<!-- TV SHOW DETAILS POPUP -->
+
+<div class="movie-modal" id="tvModal">
+
+    <div class="modal-content">
+
+        <button class="close-modal" id="closeTVModal">&times;</button>
+
+        <div class="modal-body">
+
+            <img id="tvModalPoster" src="" alt="TV Show Poster">
+
+            <div class="modal-info">
+
+                <h2 id="tvModalTitle"></h2>
+
+                <p id="tvModalDate"></p>
+
+                <p id="tvModalRating"></p>
+
+                <p id="tvModalOverview"></p>
+
+                <a id="tvTrailerButton" href="#" target="_blank">
+                    Watch Trailer
+                </a>
+
+                <button id="addTVWatchlistButton">
+                    + Add to Watchlist
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+    <footer>
+        <p>© 2026 StreamBase. All Rights Reserved.</p>
+    </footer>
+
+    <script type="module" src="../js/tvshows.js"></script>
+
+</body>
+</html>
