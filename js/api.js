@@ -1,11 +1,8 @@
-```javascript
 import { BASE_URL } from "./config.js";
 
 export async function fetchMovies(endpoint) {
     try {
-        const response = await fetch(`${BASE_URL}${endpoint}`, {
-            method: "GET"
-        });
+        const response = await fetch(`${BASE_URL}${endpoint}`);
 
         if (!response.ok) {
             throw new Error(`API Error: ${response.status}`);
@@ -18,4 +15,3 @@ export async function fetchMovies(endpoint) {
         return null;
     }
 }
-```
